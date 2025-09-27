@@ -1,0 +1,6 @@
+@UserTrackingApi_HostAddress = http://localhost:5213
+
+GET {{UserTrackingApi_HostAddress}}/usertracking/list
+Accept: application/json
+
+###
